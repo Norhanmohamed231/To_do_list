@@ -1,0 +1,10 @@
+#result li {
+    list-style-type: none;
+    font-size: 25px;
+}
+
+.div1 {
+    background-color: #ffffff;
+    padding: 5px;
+
+}
